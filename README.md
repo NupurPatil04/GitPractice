@@ -1,0 +1,1 @@
+This repository is a practice project for learning Git basics, including commits, branches, merges, and other version control features.
